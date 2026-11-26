@@ -7,7 +7,7 @@ Pure standard library; no network, no secrets, deterministic.
 
 import os
 
-LINE = "Rename Mars The Landlord \u2014 it charges rent in red dust, keeps your deposit, and never once fixes the thin air."
+LINE = "Rename Mars The Landlord \u2014 it charges rent in red dust, keeps deposits, and never once fixes the thin air."
 
 
 def main() -> None:
